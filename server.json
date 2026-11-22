@@ -3,8 +3,12 @@
   "name": "com.zoxron/mcp",
   "title": "Zoxron MCP",
   "description": "Your AI agent deploys, migrates & upgrades self-hosted Odoo ERP on a server you own.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://zoxron.com/connect",
+  "repository": {
+    "url": "https://github.com/zoxron/zoxron-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
