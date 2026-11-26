@@ -6,6 +6,9 @@
 [![Price](https://img.shields.io/badge/price-free-2FBF71)](https://zoxron.com/connect)
 [![Transport](https://img.shields.io/badge/transport-streamable--http%20%2B%20OAuth-444)](https://zoxron.com/connect/guide)
 
+[![Zoxron MCP connector on Glama](https://glama.ai/mcp/connectors/com.zoxron/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.zoxron/mcp)
+[![Zoxron MCP server on mcprush](https://mcprush.com/badge/zoxron-mcp/card.svg)](https://mcprush.com/to/zoxron-mcp?ref=badge)
+
 Zoxron MCP is a **hosted [Model Context Protocol](https://modelcontextprotocol.io) server** that lets an AI coding agent, **Claude** (Desktop / claude.ai / Claude Code) or **Codex**, provision and operate real Odoo installations for you: install, configure, migrate server to server, upgrade across major versions, run staging, backups and monitoring. **You keep the server, the data and the keys.**
 
 It is the tool we use for our own Odoo work every day. It is **free**, and it stays free (see [Why it's free](#why-its-free)).
