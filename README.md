@@ -22,7 +22,7 @@ Three honest reasons the source is not published:
 - **The code is not where the value is.** What makes it work is the accumulated operational knowledge: which dependencies each Odoo version actually needs, what breaks between majors, which fields moved, the order that turns a migration into a boring afternoon. That is years of doing the work, and it is the product.
 - **The free tier is paid for by the paid tier.** Provisioning and discovery are free and stay free. Publishing the server would end the thing that funds that promise.
 
-What you can do without an account: read this page, read the [product page](https://zoxron.com/zoxron-mcp/), and see the registry entry. Everything operational needs a free account, for the reason in the next section.
+What you can do without an account: read this page, read the [product page](https://zoxron.com/zoxron-mcp/), see the registry entry, and let your MCP client list the tools (`initialize` and `tools/list` answer without signing in). Calling any tool needs a free account, for the reason in the next section.
 
 ---
 
@@ -75,7 +75,7 @@ claude mcp add --transport http zoxron https://zoxron.com/mcp \
 }
 ```
 
-Per-client steps, kept current, are in the **[Guide](https://zoxron.com/connect/guide)** (sign-in required).
+Per-client steps, kept current, are in the **[Guide](https://zoxron.com/connect/guide)** (sign-in required). Agents installing this server can follow [llms-install.md](llms-install.md).
 
 ---
 
